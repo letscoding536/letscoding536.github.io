@@ -13,10 +13,10 @@ announcements:
 latest_posts:
   enabled: false
 ---
+
 ## About
 
 My name is HoYoung Jung.
-
 
 ## Education
 

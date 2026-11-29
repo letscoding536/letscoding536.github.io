@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: HoYoung
 middle_name:
 last_name: Jung
-contact_note: 
+contact_note:
 description: Portfolio of HoYoung Jung.
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
