@@ -1,3 +1,4 @@
+
 ---
 layout: about
 title: About
@@ -24,7 +25,7 @@ My name is HoYoung Jung.
   - B.S. in Software
   - 2023 – Present
 
-## Projects & Interests
+## Projects
 
 I am interested in software development, databases, artificial intelligence, and intelligent systems.
 
