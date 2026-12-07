@@ -1,4 +1,3 @@
-
 ---
 layout: about
 title: About
@@ -14,31 +13,9 @@ announcements:
 latest_posts:
   enabled: false
 ---
-<nav class="section-nav">
-  <a href="#about">About</a>
-  <a href="#education">Education</a>
-  <a href="#projects">Projects</a>
-  <a href="#contact">Contact</a>
-</nav>
 
-<style>
-.section-nav {
-  display: flex;
-  justify-content: center;
-  gap: 28px;
-  margin: 20px 0 40px;
-  flex-wrap: wrap;
-}
+[About](#about) · [Education](#education) · [Projects](#projects) · [Contact](#contact)
 
-.section-nav a {
-  text-decoration: none;
-  font-weight: 600;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-</style>
 ## About
 
 My name is HoYoung Jung.
